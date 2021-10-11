@@ -12,7 +12,7 @@ On this wiki page, you will find detailed information on how to use the plugin c
     - [reset](#reset)
     - [settings](#settings)
         - [Options](#options)
-- [Listeners](#listeners)
+- [Listeners and Event Handlers](#listeners-and-event-handlers)
 
 ## Commands
 
