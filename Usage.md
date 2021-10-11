@@ -13,6 +13,10 @@ On this wiki page, you will find detailed information on how to use the plugin c
     - [settings](#settings)
         - [Options](#options)
 - [Listeners and Event Handlers](#listeners-and-event-handlers)
+    - [On Player Join](#on-player-join)
+    - [On Player Death](#on-player-death)
+    - [On Ender Dragon Death](#on-ender-dragon-death)
+    - [When Timer Is Paused](#when-timer-is-paused)
 
 ## Commands
 
@@ -183,7 +187,7 @@ When a player dies, a message containing the coordinates of death is sent to the
 When the ender dragon is defeated, a message is sent to the player that killed the dragon and another message to all
 players that they won the game. If the respective [setting](#options) is set to true, the timer is paused.
 
-### When Timer is Paused
+### When Timer Is Paused
 
 If the timer is not running and the respective [setting](#options) is set to true, all interactions between player and
 world that can be cancelled are cancelled. *Example: blocks cannot be set and destroyed when the timer is paused.*
