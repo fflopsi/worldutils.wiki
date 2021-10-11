@@ -142,6 +142,9 @@ set when loading the plugin for the first time or for new settings after an upda
 lightly modified from the Javadoc that can be found
 [here](https://github.com/flopsif/world-utils/blob/main/src/main/java/me/frauenfelderflorian/worldutils/Options.java).
 
+<details>
+<summary>List of all options</summary>
+
 - `position`
     - `saveAuthor`: Saves the author of a position on creation (default: false)
 - `personalposition`
@@ -163,6 +166,8 @@ lightly modified from the Javadoc that can be found
     - `restartAfterReset`: Restarts the server after the reset command has been entered (default: true)
 - `settings`
     - `needOp`: Player needs server OP rank to be able to change settings (default: true)
+
+</details>
 
 ## Listeners and Event Handlers
 
@@ -189,6 +194,46 @@ players that they won the game. If the respective [setting](#options) is set to 
 
 If the timer is not running and the respective [setting](#options) is set to true, all interactions between player and
 world that can be cancelled are cancelled. *Example: blocks cannot be set and destroyed when the timer is paused.*
+
+<details>
+<summary>All events that are cancelled in alphabetical order:</summary>
+
+- `AreaEffectCloudApplyEvent`
+- `EnchantItemEvent`
+- `EntityAirChangeEvent`
+- `EntityDamageByEntityEvent`
+- `EntityDamageEvent`
+- `EntityExhaustionEvent`
+- `EntityPickupItemEvent`
+- `EntityPotionEffectEvent`
+- `EntityRegainHealthEvent`
+- `EntityShootBowEvent`
+- `EntityTameEvent`
+- `EntityToggleGlideEvent`
+- `HangingBreakByEntityEvent`
+- `InventoryClickEvent`
+- `InventoryDragEvent`
+- `ItemDespawnEvent`
+- `PlayerBucketEmptyEvent`
+- `PlayerBucketFillEvent`
+- `PlayerDropItemEvent`
+- `PlayerEditBookEvent`
+- `PlayerFishEvent`
+- `PlayerInteractEntityEvent`
+- `PlayerInteractEvent`
+- `PlayerItemConsumeEvent`
+- `PlayerItemDamageEvent`
+- `PlayerItemMendEvent`
+- `PlayerPortalEvent`
+- `PlayerSwapHandItemsEvent`
+- `PlayerTakeLecternBookEvent`
+- `ProjectileHitEvent`
+- `ProjectileLaunchEvent`
+- `RaidTriggerEvent`
+- `VehicleDamageEvent`
+- `VehicleExitEvent`
+
+</details>
 
 If the timer is not running and the respective [setting](#options) is set to true, all movements of all players are
 cancelled (camera movements included). *Warning: movements are cancelled with a small delay, which results in heavy
