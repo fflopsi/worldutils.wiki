@@ -1,6 +1,6 @@
 - [Home](Home)
     - [What is WorldUtils?](Home#worldutils-explained-quickly)
-- [Usage](Usage)
+- [How to Use this Plugin](Usage)
     - [Commands](Usage#commands)
         - [position](Usage#position)
         - [personalposition](Usage#personalposition)
