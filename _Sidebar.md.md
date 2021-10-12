@@ -11,5 +11,5 @@
     - [Listeners and Event Handlers](Usage#listeners-and-event-handlers)
         - [On Player Join](Usage#on-player-join)
         - [On Player Death](Usage#on-player-death)
-        - [On Dragon Death](Usage#on-dragon-death)
+        - [On Ender Dragon Death](Usage#on-ender-dragon-death)
         - [When Timer Is Paused](Usage#when-timer-is-paused)
