@@ -153,6 +153,8 @@ lightly modified from the Javadoc that can be found
 - `timer`
     - `addPlayerOnJoin`: Add a player to the timer automatically when joining (makes the timer visible for the player,
       default: true)
+    - `startOnPlayerJoinIfWasRunninng`: Start the timer automatically when the first player joins if the timer was
+      running when the last player left the last time (default: false)
     - `progressMinute`: Timer progress bar displays the progress of the current minute instead of hour (default:
       false)
     - `allowBelowZero`: Allows the timer to go below zero into negative values (default: false)
