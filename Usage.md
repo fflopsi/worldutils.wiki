@@ -182,7 +182,7 @@ In this section, all the listeners and event handlers are explained in detail.
 ### On Player Join
 
 When a player joins, a small welcome message is sent to this player. The player is added to the timer (e.g. the timer
-becomes visible for the player) if the respective [setting](#options) is set to true.
+becomes visible for the player) and the timer starts running if the respective [settings](#options) are set to true.
 
 ### On Player Death
 
