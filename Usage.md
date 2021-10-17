@@ -162,12 +162,13 @@ lightly modified from the Javadoc that can be found
     - `disableMovementOnPause`: Disables player movement when timer is paused (default: false)
     - `pauseOnDragonDeath`: Timer pauses when the ender dragon is defeated (default: true)
 - `reset`
+    - `needOp`: Player needs server OP rank to reset the server (default: true)
     - `needConfirm`: Reset command needs confirm as first and only argument to start resetting world (default: true)
     - `deletePositions`: Deletes all positions on server reset (default: true)
     - `resetSettings`: Resets settings to default values on server reset (default: false)
     - `restartAfterReset`: Restarts the server after the reset command has been entered (default: true)
 - `settings`
-    - `needOp`: Player needs server OP rank to be able to change settings (default: true)
+    - `needOp`: Player needs server OP rank to change settings (default: true)
 
 </details>
 
