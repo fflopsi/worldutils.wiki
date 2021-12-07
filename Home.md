@@ -23,6 +23,8 @@ This plugin fixes all that in one go! With WorldUtils, you have a handy set of c
   chat.
 - `timer`: A small timer available at your command as a bossbar at the top of the screen. Start, stop, and set the time
   for your exact needs.
+- `personaltimer`: The same as `timer`, but visible only for yourself. If you want to, you can give viewing access to
+  other players, so that they can see your personal timer and follow your journey.
 - `reset`: Just reset your whole server with one simple command that deletes everything that is necessary that a
   complete new world with another seed can be generated.
 - `settings`: Customize this plugin and adapt it to your needs with these settings.
