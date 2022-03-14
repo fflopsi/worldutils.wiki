@@ -28,4 +28,4 @@ This plugin fixes all that in one go! With WorldUtils, you have a handy set of c
 - `reset`: Just reset your whole server with one simple command that deletes everything that is necessary that a
   complete new world with another seed can be generated.
 - `settings`: Customize this plugin and adapt it to your needs with these settings.
-- ... and more to come in further updates!
+- ... and more to come in future updates!
