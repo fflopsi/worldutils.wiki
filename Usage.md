@@ -121,11 +121,13 @@ their timer.
 The alias for this command is `ptmr`.
 
 The syntax for this command is (the same as for the command `timer`, except for the additionally possible argument
-`<playername>`): `/personaltimer (invite | join <playername>) | visible | running | reverse | reset | (set | add [[[<d>]
-<h>] <min>] <s>)`. Details on the syntax are available [here](#timer).
+`<playername>`): `/personaltimer (invite | join | leave | remove <playername>) | visible | running | reverse | reset |
+(set | add [[[<d>] <h>] <min>] <s>)`. Details on the remaining syntax are available [here](#timer).
 
 - `invite | join <playername>` either permits another player to see ones own personal timer or attempts to join another
   player's personal timer (the latter is only possible if the respective [setting](#options) `joinable` is set to true).
+- `leave | remove <playername>` either leaves another player's personal timer or removes another player from the own
+  personal timer.
 
 ### reset
 
