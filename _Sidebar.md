@@ -6,6 +6,7 @@
         - [personalposition](Usage#personalposition)
         - [sendposition](Usage#sendposition)
         - [timer](Usage#timer)
+        - [personaltimer](Usage#personaltimer)
         - [reset](Usage#reset)
         - [settings](Usage#settings)
     - [Listeners and Event Handlers](Usage#listeners-and-event-handlers)
