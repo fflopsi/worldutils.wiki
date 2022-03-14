@@ -9,6 +9,7 @@ On this wiki page, you will find detailed information on how to use the plugin c
     - [personalposition](#personalposition)
     - [sendposition](#sendposition)
     - [timer](#timer)
+    - [personaltimer](#personaltimer)
     - [reset](#reset)
     - [settings](#settings)
         - [Options](#options)
@@ -63,7 +64,7 @@ The syntax for this command is: `/position <name> | list | clear | (tp | del <na
 The command `personalposition` is used for the same purpose and in the exact same way as the command ```position```,
 with one change: All saved personal positions are only visible for the player who saved them.
 
-The aliases for this command are `personalpos`, `perspos` and `ppos`.
+The alias for this command is `ppos`.
 
 The syntax for this command is (the same as for the
 command `position`): `/personalposition <name> | list | clear | (tp | del <name>)`. Details on the syntax are
@@ -83,7 +84,7 @@ players personal positions if they know the exact name.*
 
 The command `sendposition` is used for sending your current location to other players.
 
-The aliases for this command are `sendpos` and `spos`.
+The alias for this command is `spos`.
 
 The syntax for this command is: `/sendposition [<playername>]`, where `<playername>` is the name of any other online
 player.
@@ -111,11 +112,26 @@ The syntax for this command is: `/timer visible | running | reverse | reset | (s
   expressed in seconds alone, in minutes and seconds, in hours, minutes and seconds or in days, hours, minutes and
   seconds. Depending on how many additional arguments you pass (from one up to four), these are interpreted differently.
 
+### personaltimer
+
+The command `personaltimer` ist used for the same purpose and in the exact same way as the command position, with one
+change: Each player's personal time is only visible for the player itself, except when they permit another player to see
+their timer.
+
+The alias for this command is `ptmr`.
+
+The syntax for this command is (the same as for the command `timer`, except for the additionally possible argument
+`<playername>`): `/personaltimer (invite | join <playername>) | visible | running | reverse | reset | (set | add [[[<d>]
+<h>] <min>] <s>)`. Details on the syntax are available [here](#timer).
+
+- `invite | join <playername>` either permits another player to see ones own personal timer or attempts to join another
+  player's personal timer (the latter is only possible if the respective [setting](#options) `joinable` is set to true).
+
 ### reset
 
 The command `reset` is used for resetting the whole world. When the command is entered, a countdown of 10 seconds starts
 at the end of which all players are kicked from the server and all world files are deleted (at the next server startup).
-If the respective [setting](#options) is set, the server is restarted right away.
+If the respective [setting](#options) is set, the plugin tries to restart the server instantly.
 
 The syntax for this command is: `/reset [confirm]`.
 
@@ -140,7 +156,7 @@ The syntax for this command is: `/settings <commandname> <setting> true | false`
 This is a complete list of all the possible options that can be set via the command `settings`. The default values are
 set when loading the plugin for the first time or for new settings after an update. All the descriptions are taken and
 lightly modified from the Javadoc that can be found
-[here](https://github.com/flopsif/world-utils/blob/main/src/main/java/me/frauenfelderflorian/worldutils/Options.java).
+[here](https://github.com/WorldUtils/world-utils/blob/main/src/main/java/me/frauenfelderflorian/worldutils/config/Prefs.java).
 
 <details>
 <summary>List of all options</summary>
@@ -161,6 +177,14 @@ lightly modified from the Javadoc that can be found
     - `disableInteractionsOnPause`: Disables player interactions when timer is paused (default: true)
     - `disableMovementOnPause`: Disables player movement when timer is paused (default: false)
     - `pauseOnDragonDeath`: Timer pauses when the ender dragon is defeated (default: true)
+- `personaltimer`:
+    - `visibleOnJoin`: Shows the personal timer automatically when the player joins the world (default: false)
+    - `startOnPlayerJoinIfWasRunning`: Starts the timer automatically when the player joins the world (default: false)
+    - `progressMinute`: Timer progress bar displays the progress of the current minute instead of hour (default:
+      false)
+    - `allowBelowZero`: Allows the timer to go below zero into negative values (default: false)
+    - `pauseOnDragonDeath`: Timer pauses when the ender dragon is defeated (default: true)
+    - `joinable`: Makes the personal timer joinable for other players (default: false)
 - `reset`
     - `needOp`: Player needs server OP rank to reset the server (default: true)
     - `needConfirm`: Reset command needs confirm as first and only argument to start resetting world (default: true)
