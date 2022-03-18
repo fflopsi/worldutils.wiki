@@ -166,7 +166,7 @@ lightly modified from the Javadoc that can be found
 - `position`
     - `saveAuthor`: Saves the author of a position on creation (default: false)
 - `personalposition`
-    - `makeAccessibleGlobally`: Makes everyone's personal positions accessible for everyone else (without tab
+    - `makeAccessibleGlobally`: Makes the player's personal positions accessible for everyone else (without tab
       completion) (default: false)
 - `timer`
     - `addPlayerOnJoin`: Add a player to the timer automatically when joining (makes the timer visible for the player,
