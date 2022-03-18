@@ -72,7 +72,7 @@ available [here](#position).
 
 #### makeAccessibleGlobally
 
-If the [setting](#options) `makeAccessibleGlobally` is set to `true`, every player's personal position is accessible by
+If the [setting](#options) `makeAccessibleGlobally` is set to `true`, the player's personal position is accessible by
 every other player and the console. To see another player's personal position,
 type `/personalposition <playername> <positionname>`, where `<playername>` is the name of the player the personal
 position belongs to and `<positionname>` is the name of the personal position.
